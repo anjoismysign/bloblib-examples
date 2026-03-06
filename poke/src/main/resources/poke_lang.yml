@@ -1,0 +1,14 @@
+Poke:
+  Poke-Other:
+    Type: CHAT
+    Message: '&7You poked &f%player%&7!'
+  Poked:
+    Type: TITLE
+    Title: '&f&lPOKED!'
+    Subtitle: '&7%player% poked you'
+    BlobSound: Poke.Poked
+  Cooldown:
+    Type: TITLE
+    Title: '&c&lSLOW DOWN!'
+    Subtitle: '&7Wait %seconds%s'
+    BlobSound: Poke.Cooldown

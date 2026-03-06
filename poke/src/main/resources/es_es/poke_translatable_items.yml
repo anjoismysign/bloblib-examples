@@ -1,0 +1,14 @@
+Locale: es_es
+Poke:
+  Book:
+    ItemStack:
+      Material: BOOK
+      ItemName: 'Libro de tocar'
+      Lore:
+        - '&fClick derecho &7para usar'
+  UI-Other:
+    ItemStack:
+      Material: LEATHER_HELMET
+      ItemName: '%player%'
+      Lore:
+        - '&7Click para tocar'

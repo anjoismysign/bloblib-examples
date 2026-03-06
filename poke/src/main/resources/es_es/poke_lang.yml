@@ -1,0 +1,15 @@
+Locale: es_es
+Poke:
+  Poke-Other:
+    Type: CHAT
+    Message: '&7Tocaste a &f%player%&7 con el dedo!'
+  Poked:
+    Type: TITLE
+    Title: '&f&lTOCADO!'
+    Subtitle: '&7%player% te ha tocado con el dedo'
+    BlobSound: Poke.Poked
+  Cooldown:
+    Type: TITLE
+    Title: '&c&lDESACELERA!'
+    Subtitle: '&7Espera %seconds%s'
+    BlobSound: Poke.Cooldown

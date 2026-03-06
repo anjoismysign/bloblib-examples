@@ -1,0 +1,14 @@
+# Get sounds in https://minecraft.wiki/w/Sounds.json#Java_Edition_values
+Poke:
+  # Plays block.note_block.harp with normal volume and pitch in the world, so any near player will hear it
+  Poked:
+    Sound: block.note_block.harp
+    Volume: 1.0
+    Pitch: 1.0
+    Audience: WORLD
+  # Plays block.note_block.pling with normal volume and a little bit lowered pitch to a specific player, so just that player can hear it
+  Cooldown:
+    Sound: block.note_block.pling
+    Volume: 1.0
+    Pitch: 0.9
+    Audience: PLAYER

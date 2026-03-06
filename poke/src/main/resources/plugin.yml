@@ -1,0 +1,7 @@
+name: poke
+version: 1.0
+main: io.github.anjoismysign.poke.Poke
+api-version: 1.21
+commands:
+  poke:
+    description: poke

@@ -1,0 +1,13 @@
+Poke:
+  Book:
+    ItemStack:
+      Material: BOOK
+      ItemName: 'Poke Book'
+      Lore:
+        - '&fRMB &7to use'
+  UI-Other:
+    ItemStack:
+      Material: LEATHER_HELMET
+      ItemName: '%player%'
+      Lore:
+        - '&7Click to poke'
